@@ -18,10 +18,10 @@
 # Memory Profiler generated files
 # MemoryCaptures can get excessive in size
 # They also could contain extremely sensitive data
-/[Mm]emory[Cc]aptures/
+[Mm]emory[Cc]aptures/
 
 # Recordings can get excessive in size
-/[Rr]ecordings/
+[Rr]ecordings/
 
 # Uncomment this line if you wish to ignore the asset store tools plugin
 # /[Aa]ssets/AssetStoreTools*
@@ -84,16 +84,16 @@ tmpinst-dir.stamp
 crashlytics-build.properties
 
 # Blender generated backup files
-/[Aa]ssets/**/*.blend1
-/[Aa]ssets/**/*.blend1.meta
+[Aa]ssets/**/*.blend1
+[Aa]ssets/**/*.blend1.meta
 
 # TouchDesigner generated cache files
-/[Aa]ssets/**/TDImportCache/
-/[Aa]ssets/**/TDImportCache.meta
+[Aa]ssets/**/TDImportCache/
+[Aa]ssets/**/TDImportCache.meta
 
 # Unity Crash Recovery generated files
-/[Aa]ssets/_Recovery/
-/[Aa]ssets/_Recovery.meta
+[Aa]ssets/_Recovery/
+[Aa]ssets/_Recovery.meta
 
 # Addressables default ignores, before user customizations
 # By default, Addressables content builds will generate addressables_content_state.bin
