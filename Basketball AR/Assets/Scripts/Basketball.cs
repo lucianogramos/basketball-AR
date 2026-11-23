@@ -8,6 +8,9 @@ public class Basketball : MonoBehaviour
     [SerializeField]
     private float forceFactor = 1.8f;
 
+    [SerializeField]
+    private Vector3 startPosition = new(0, 0, 1.5f);
+
     private Rigidbody rb;
     private Grabbable grabbable;
 
@@ -19,28 +22,45 @@ public class Basketball : MonoBehaviour
 
     void OnEnable()
     {
-        if (grabbable != null)
-            grabbable.WhenPointerEventRaised += OnInteract;
+        if (grabbable != null) 
+        {
+            grabbable.WhenPointerEventRaised += WhenPointerEventRaised;
+        }
     }
 
     void OnDisable()
     {
         if (grabbable != null)
-            grabbable.WhenPointerEventRaised -= OnInteract;
+        {
+            grabbable.WhenPointerEventRaised -= WhenPointerEventRaised;
+        }
     }
 
-    private void OnInteract(PointerEvent evt)
+    private void Update()
+    {
+        if (OVRInput.GetDown(OVRInput.Button.One))
+        {
+            ResetPosition();
+        }
+    }
+
+    private void WhenPointerEventRaised(PointerEvent evt)
     {
         // Quando o jogador solta o objeto (Unselect), multiplica a velocidade calculada pela Meta
         if (evt.Type == PointerEventType.Unselect && rb != null)
         {
-            StartCoroutine(applyForce());
+            StartCoroutine(ApplyForce());
         }
     }
 
-    private IEnumerator applyForce()
+    private IEnumerator ApplyForce()
     {
         yield return new WaitForFixedUpdate();
         rb.linearVelocity *= forceFactor;
+    }
+
+    private void ResetPosition()
+    {
+        transform.position = startPosition;
     }
 }

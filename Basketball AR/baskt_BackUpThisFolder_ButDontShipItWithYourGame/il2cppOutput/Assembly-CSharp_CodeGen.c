@@ -1,0 +1,78 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void Basketball_Awake_m6FBF8A17905B251D8DAC54957900A2B7C8E447F8 (void);
+extern void Basketball_OnEnable_m3022686F3849645B11582E61CF56DC4202860C2F (void);
+extern void Basketball_OnDisable_mB9BC305561E3B5C6AF4C0F87066247D7BC9E30CD (void);
+extern void Basketball_OnInteract_m5D8E6BC52FA9E2E4B662642F98F71656F14560E1 (void);
+extern void Basketball_applyForce_m6DA1B1D86DDAFEAF0F56C74EA1822E183F22F921 (void);
+extern void Basketball__ctor_m594EC29AE10E57FABAF1B2FE66645F6EB698E227 (void);
+extern void U3CapplyForceU3Ed__7__ctor_m2CDA2CB8782F238B3DD154A8DC4DD424D6548FEC (void);
+extern void U3CapplyForceU3Ed__7_System_IDisposable_Dispose_mD8A770E7B0009E65B68BC5B973FB4503BA2CB648 (void);
+extern void U3CapplyForceU3Ed__7_MoveNext_mFCB084D7425E876E91597362B890CA67B9F44EF5 (void);
+extern void U3CapplyForceU3Ed__7_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mCC5FD603B84E4C278409AA3A4D44ABF00F76BFCB (void);
+extern void U3CapplyForceU3Ed__7_System_Collections_IEnumerator_Reset_m3FF724D83586652ACC75A85559790B861A2E0637 (void);
+extern void U3CapplyForceU3Ed__7_System_Collections_IEnumerator_get_Current_m3CE8C9D9F1C8B7A4780740B5B1A16D0D9B7D14A9 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+static Il2CppMethodPointer s_methodPointers[14] = 
+{
+	Basketball_Awake_m6FBF8A17905B251D8DAC54957900A2B7C8E447F8,
+	Basketball_OnEnable_m3022686F3849645B11582E61CF56DC4202860C2F,
+	Basketball_OnDisable_mB9BC305561E3B5C6AF4C0F87066247D7BC9E30CD,
+	Basketball_OnInteract_m5D8E6BC52FA9E2E4B662642F98F71656F14560E1,
+	Basketball_applyForce_m6DA1B1D86DDAFEAF0F56C74EA1822E183F22F921,
+	Basketball__ctor_m594EC29AE10E57FABAF1B2FE66645F6EB698E227,
+	U3CapplyForceU3Ed__7__ctor_m2CDA2CB8782F238B3DD154A8DC4DD424D6548FEC,
+	U3CapplyForceU3Ed__7_System_IDisposable_Dispose_mD8A770E7B0009E65B68BC5B973FB4503BA2CB648,
+	U3CapplyForceU3Ed__7_MoveNext_mFCB084D7425E876E91597362B890CA67B9F44EF5,
+	U3CapplyForceU3Ed__7_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mCC5FD603B84E4C278409AA3A4D44ABF00F76BFCB,
+	U3CapplyForceU3Ed__7_System_Collections_IEnumerator_Reset_m3FF724D83586652ACC75A85559790B861A2E0637,
+	U3CapplyForceU3Ed__7_System_Collections_IEnumerator_get_Current_m3CE8C9D9F1C8B7A4780740B5B1A16D0D9B7D14A9,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+};
+static const int32_t s_InvokerIndices[14] = 
+{
+	20203,
+	20203,
+	20203,
+	15507,
+	19978,
+	20203,
+	15393,
+	20203,
+	19736,
+	19978,
+	20203,
+	19978,
+	32642,
+	20203,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	14,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
