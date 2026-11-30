@@ -11,13 +11,18 @@ public class Basketball : MonoBehaviour
     [SerializeField]
     private Vector3 startPosition = new(0, 0, 1.5f);
 
+    [SerializeField]
+    private AudioClip[] sfx;
+
     private Rigidbody rb;
     private Grabbable grabbable;
+    private AudioSource audioSource;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
         grabbable = GetComponent<Grabbable>();
+        audioSource = GetComponent<AudioSource>();
     }
 
     void OnEnable()
@@ -41,6 +46,16 @@ public class Basketball : MonoBehaviour
         if (OVRInput.GetDown(OVRInput.Button.One))
         {
             ResetPosition();
+        }
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Ring") || collision.gameObject.CompareTag("Floor"))
+        {
+            int index = Random.Range(0, sfx.Length);
+            AudioClip currentAudioClip = sfx[index];
+            audioSource.PlayOneShot(currentAudioClip);
         }
     }
 
